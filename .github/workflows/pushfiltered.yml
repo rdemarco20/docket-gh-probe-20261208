@@ -1,0 +1,11 @@
+name: pushfiltered
+on:
+  push:
+    branches-ignore: [main]
+    paths:
+      - 'src/**'
+jobs:
+  pushfiltered:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo pushfiltered
